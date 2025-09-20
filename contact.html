@@ -1,0 +1,94 @@
+ <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contact — SKO Catering & Events</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="container header">
+<a href="index.html" class="brand">
+<img src="IMG_2877.jpeg" alt="logo">
+<div><h1>SKO Catering & Events</h1></div>
+</a>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+</nav>
+</header>
+
+<main class="container">
+<section class="hero-card">
+<h2>Contact Us</h2>
+<p class="text-muted">Send your quotation requests directly to our WhatsApp. We'll reply quickly.</p>
+
+<div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:12px">
+<div style="flex:1; min-width:260px" class="card">
+<h3>Quick Contact</h3>
+<div class="quick-contacts" style="margin-top:8px">
+<div class="quick-card">
+<div>
+<strong>Sibusiso</strong><br>
+<div class="small text-muted">Head Chef</div>
+</div>
+<div style="margin-left:auto">
+<a href="#" onclick="quickWhatsApp('Hello Sibusiso, I would like a quote.');">WhatsApp</a>
+</div>
+</div>
+
+<div class="quick-card">
+<div>
+<strong>Khetha</strong><br>
+<div class="small text-muted">Operations</div>
+</div>
+<div style="margin-left:auto">
+<a href="#" onclick="quickWhatsApp('Hello Khetha, I would like a quote.');">WhatsApp</a>
+</div>
+</div>
+
+<div class="quick-card">
+<div>
+<strong>Octavia</strong><br>
+<div class="small text-muted">Client Care</div>
+</div>
+<div style="margin-left:auto">
+<a href="#" onclick="quickWhatsApp('Hello Octavia, I would like a quote.');">WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+
+<div style="flex:1; min-width:320px" class="card">
+<h3>Send Quotation via WhatsApp</h3>
+<form id="contactForm" class="form" onsubmit="event.preventDefault(); sendWhatsAppQuote('contactForm')">
+<input class="input" name="name" placeholder="Your full name" required>
+<input class="input" name="phone" placeholder="Phone or WhatsApp number" required>
+<div class="row">
+<input class="input col" name="guests" placeholder="Number of guests">
+<input class="input col" name="date" type="date" placeholder="Event date">
+</div>
+<input class="input" name="eventType" placeholder="Event type (wedding, birthday...)">
+<textarea class="input" name="notes" placeholder="Give us any details (venue, preferences, allergies)" rows="4"></textarea>
+<div style="display:flex; gap:10px; margin-top:6px">
+<button class="btn btn-primary" type="submit">Send to WhatsApp</button>
+<button class="btn btn-outline" type="button" onclick="window.location='tel:0670402631'">Call Us</button>
+</div>
+<div class="small text-muted" style="margin-top:8px">We typically respond within a few hours during business hours.</div>
+</form>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div>© SKO Catering & Events</div>
+<div class="small text-muted">WhatsApp: <a href="#" onclick="quickWhatsApp('Hello SKO Catering & Events, I would like a quote.');">067 040 2631</a></div>
+</footer>
+</main>
+
+<script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SKO Catering & Events — Home</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="container header">
+<a href="index.html" class="brand">
+<img src="IMG_2877.jpeg" alt="SKO Catering & Events logo">
+<div>
+<h1>SKO Catering & Events</h1>
+<div class="small text-muted">Creating memorable moments</div>
+</div>
+</a>
+
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<a class="btn btn-primary" href="#" onclick="quickWhatsApp('Hello SKO Catering & Events, I would like a quote.');">💬 WhatsApp</a>
+</nav>
+
+<div class="mobile-nav">
+<button class="btn btn-primary" onclick="quickWhatsApp('Hello SKO Catering & Events, I would like a quote.');">WhatsApp</button>
+</div>
+</header>
+
+<main class="container">
+<section class="hero">
+<div class="hero-card">
+<span class="badge">SKO Catering & Events</span>
+<h2>Delicious food, beautiful events — effortless for you.</h2>
+<p class="lead">Weddings, birthdays, corporate functions — we provide catering, decor, tents, tables and everything you need to make your event unforgettable.</p>
+
+<div class="hero-cta">
+<a class="btn btn-primary" href="contact.html">Book a consultation</a>
+<a class="btn" href="#" onclick="quickWhatsApp('Hello SKO Catering & Events, I need a quote for an event.');">Request Quote on WhatsApp</a>
+</div>
+
+<div class="grid" style="margin-top:18px">
+<div class="card">
+<h3>Full Service Catering</h3>
+<p>Menus tailored to your tastes — plated, buffet or traditional muthi-style platters.</p>
+<a class="small" href="services.html">Learn more →</a>
+</div>
+<div class="card">
+<h3>Event Equipment</h3>
+<p>Frame tents, tables, chairs, linen, and draping services included.</p>
+<a class="small" href="menu.html">View Catalog →</a>
+</div>
+<div class="card">
+<h3>Decor & Styling</h3>
+<p>From simple elegance to full-theme transformations — we handle styling & setup.</p>
+<a class="small" href="gallery.html">See our work →</a>
+</div>
+</div>
+</div>
+
+<div class="hero-right">
+<div class="card center">
+<img src="assets/hero.jpg" alt="Event setup" class="responsive-img" onerror="this.style.display='none'">
+<h3 style="margin-top:12px">Quick Quote</h3>
+<p class="small text-muted">Fill these details and send directly to our WhatsApp.</p>
+
+<div style="margin-top:8px">
+<form id="quickForm" class="form" onsubmit="event.preventDefault(); sendWhatsAppQuote('quickForm')">
+<input class="input" name="name" placeholder="Your name" required>
+<input class="input" name="phone" placeholder="Phone or WhatsApp number" required>
+<div class="row">
+<input class="input col" name="guests" placeholder="Number of guests">
+<input class="input col" name="date" placeholder="Event date (optional)" type="date">
+</div>
+<input class="input" name="eventType" placeholder="Event type (wedding, birthday...)">
+<textarea class="input" name="notes" placeholder="Any additional info" rows="3"></textarea>
+
+<div style="display:flex; gap:8px; margin-top:6px">
+<button class="btn btn-primary" type="submit">Send Quote on WhatsApp</button>
+<a class="btn btn-outline" href="contact.html">Contact</a>
+</div>
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="margin-top:28px">
+<h3>Popular Packages</h3>
+<div class="grid">
+<div class="card">
+<h4>Wedding Basic</h4>
+<p class="text-muted">Catering for 80 guests — buffet, equipment & 2 servers.</p>
+<a class="small" href="services.html">Request quote →</a>
+</div>
+<div class="card">
+<h4>Birthday Celebration</h4>
+<p class="text-muted">Custom menu selection, decor & cake table setup.</p>
+<a class="small" href="services.html">Request quote →</a>
+</div>
+<div class="card">
+<h4>Corporate Function</h4>
+<p class="text-muted">Finger foods, buffet, and coffee station options.</p>
+<a class="small" href="services.html">Request quote →</a>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div>© <strong>SKO Catering & Events</strong> — Deliciously done.</div>
+<div class="small text-muted">Phone/WhatsApp: <a href="#" onclick="quickWhatsApp('Hello SKO Catering & Events, I would like a quote.');">067 040 2631</a></div>
+</footer>
+</main>
+
+<script src="scripts.js"></script>
+</body>
+</html>
